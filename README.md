@@ -1,16 +1,15 @@
-# calculadora
+# Calculadora Flutter
 
-A new Flutter project.
+Aplicación de calculadora moderna y minimalista desarrollada con Flutter. Este proyecto se enfoca en una interfaz de usuario limpia y una gestión de estado eficiente.
 
-## Getting Started
+Características
+ **Gestión de Estado:** Implementado con `GetX` para una lógica reactiva.
+ **Diseño:** Interfaz Dark Mode con botones personalizados y optimización de espacio.
+ **Multiplataforma:** Compila perfectamente para Windows, Web y Android/iOS.
+ **Operaciones:** Soporte para suma, resta, multiplicación, división, potencias y uso de paréntesis.
 
-This project is a starting point for a Flutter application.
+## Tecnologías utilizadas
+* [Flutter](https://flutter.dev) - Framework de UI.
+* [GetX](https://pub.dev/packages/get) - Para navegación y gestión de estado.
+* [Google Fonts](https://fonts.google.com/) - Para una tipografía estilizada.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
